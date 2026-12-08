@@ -305,3 +305,8 @@ If required for clarity, a reason for the decision will be added.
 | D0284 | 2026-11-05 | William Haese-Hill | Unanimously | Approve the updated RSECon27 Terms of Reference and onboarding requirements |
 | D0285 | 2026-11-05 | William Haese-Hill | Unanimously | Approve the RSECon27 Conference Vision Statement |
 | D0286 | 2026-11-05 | William Haese-Hill | Approved - 10 in favour, 1 abstention | Move the new Society website theme to the deployment phase |
+| D0287 | 2026-12-06 | Stephen Thompson | Unanimously | Approval for Samantha Ahearn to use £2500 of Society funds to sponsor an Open UK RSE Award |
+| D0288 | 2026-12-06 | Stephen Thompson | Unanimously | Approved funding for event series "What next for the RSE Movement in the UK", including money for travel bursaries and a virtual event. |
+| D0289 | 2026-12-06 | Stephen Thompson | Unanimously | Approved the Cloud Native Special Interest Group Terms of Reference |
+| D0290 | 2026-12-06 | Stephen Thompson | Unanimously | Approve the deletion of the "Annual RSE Conference Volunteer Management Policy"  |
+| D0291 | 2026-12-06 | Stephen Thompson | 7 in favour, 1 abstention | Approved updates to the separate "Volunteer Management Policy"  |
